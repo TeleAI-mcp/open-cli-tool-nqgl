@@ -1,2 +1,3 @@
-# open-cli-tool-nqgl
-Automated issue comment bot repository
+# Open Cli Tool Nqgl
+
+Automated issue comment bot repository.
